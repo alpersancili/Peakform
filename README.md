@@ -240,3 +240,8 @@ docs/           Product brief
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+
+## Built with Claude Code
+
+I built this project with [Claude Code](https://claude.com/claude-code), Anthropic's AI coding agent, from planning through the code, tests and deployment.
